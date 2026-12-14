@@ -14,6 +14,9 @@
 [submodule "gtxlsx"]
 	path = gtxlsx
 	url = https://github.com/JanMarvin/gtxlsx
+[submodule "hmslite"]
+	path = hmslite
+	url = https://github.com/JanMarvin/hmslite
 [submodule "libxdiffR"]
 	path = libxdiffR
 	url = https://github.com/JanMarvin/libxdiffR
